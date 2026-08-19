@@ -59,7 +59,7 @@
 </div></header>
 <main>
 
-<div class="lede"><strong>Summary:</strong> the Game requires no account, shows no ads, does not track you across apps, and sends no usage data to any server. The only information that leaves your device is what is needed to process in-app purchases.</div>
+<div class="lede"><strong>Summary:</strong> the Game requires no account, shows no ads, does not track you across apps, and sends no usage data to any server. The only information that leaves your device is what is needed to manage in-app purchases.</div>
 
 <h2>1. Who we are</h2>
 <p>The Game is developed and operated by Felipe Teo ("we"). For any privacy matter, write to <a href="mailto:felipe.teo087@gmail.com">felipe.teo087@gmail.com</a>.</p>
@@ -69,13 +69,14 @@
 <p>All of your progress — chosen club, board items, chapters, coins, energy, settings — is stored <strong>exclusively in local storage on your device</strong>. If you uninstall the Game, that data is deleted with it.</p>
 
 <h2>3. Data that leaves your device</h2>
-<p><strong>In-app purchases only.</strong> If you buy gems, energy, packs, a Season Pass or VIP:</p>
+<p>The Game communicates with <strong>a single external service</strong>: <strong>RevenueCat</strong>, which manages purchases and subscriptions.</p>
+<p><strong>When you open the Game.</strong> An <strong>anonymous installation identifier</strong> is generated — not linked to your name, email or any account — and the app queries RevenueCat's servers to check whether this device has active purchases or subscriptions. This is what allows your previous purchases to be restored automatically. That communication carries the anonymous identifier and basic technical device information (model, operating system, app version and country).</p>
+<p><strong>When you make a purchase.</strong> If you buy gems, energy, packs, a Season Pass or VIP:</p>
 <ul>
   <li>Payment is processed <strong>entirely by the Apple App Store or Google Play</strong>. We <strong>never</strong> see, receive or store your card details.</li>
-  <li>We use <strong>RevenueCat</strong> to validate the receipt, credit the purchased item, and let you restore purchases on another device. This generates an <strong>anonymous installation identifier</strong> that is not linked to your name or email.</li>
-  <li>Transaction data is recorded: which product was purchased, the store receipt, and subscription status.</li>
+  <li>RevenueCat validates the receipt, credits the purchased item, and records the transaction data: which product was purchased, the store receipt, and subscription status.</li>
 </ul>
-<p>If you never make a purchase, <strong>no data leaves your device</strong>.</p>
+<p>Apart from this communication with RevenueCat, <strong>no other data leaves your device</strong> — your game progress remains entirely local.</p>
 
 <h2>4. Randomised items</h2>
 <p>The Game sells card packs and scratch cards whose contents are <strong>randomised</strong>. The probability of each rarity is shown inside the Game, before purchase, in the "View odds" panel. No item is convertible into money (see Terms of Service, section 3).</p>
